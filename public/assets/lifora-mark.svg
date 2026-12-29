@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" fill="none">
+  <defs>
+    <linearGradient id="liforaDrop" x1="60" y1="22" x2="60" y2="96" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#E11D48"/>
+      <stop offset="55%" stop-color="#C81E3A"/>
+      <stop offset="100%" stop-color="#881337"/>
+    </linearGradient>
+    <linearGradient id="liforaRing" x1="12" y1="12" x2="108" y2="108" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#C81E3A"/>
+      <stop offset="50%" stop-color="#FB7185"/>
+      <stop offset="100%" stop-color="#0F766E"/>
+    </linearGradient>
+  </defs>
+  <circle cx="60" cy="60" r="52" stroke="url(#liforaRing)" stroke-width="4.5" stroke-dasharray="90 22 46 18" stroke-linecap="round"/>
+  <circle cx="60" cy="60" r="42" stroke="#FECDD3" stroke-width="1.5" stroke-dasharray="4 6"/>
+  <circle cx="60" cy="8" r="4.5" fill="#C81E3A"/>
+  <path d="M60 24C60 24 35 54.5 35 72C35 85.8071 46.1929 97 60 97C73.8071 97 85 85.8071 85 72C85 54.5 60 24 60 24Z" fill="url(#liforaDrop)"/>
+  <path d="M44 72H51L55 61L61 81L66 67L70 72H76" stroke="#FFFFFF" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M51 47C47 53 43.5 61 43.5 67" stroke="rgba(255,255,255,0.45)" stroke-width="2.6" stroke-linecap="round"/>
+</svg>
