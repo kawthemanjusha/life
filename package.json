@@ -1,0 +1,24 @@
+{
+  "name": "lifora",
+  "version": "1.0.0",
+  "description": "LIFORA — Community Blood Donor Registry, Emergency Request System, Ambulance Transport, Donor Care & Smart Pulse Check",
+  "main": "server/index.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node server/index.js",
+    "dev": "node --watch server/index.js",
+    "test:security": "node server/verify.js"
+  },
+  "keywords": [
+    "lifora",
+    "blood-donor",
+    "emergency-blood-request",
+    "ambulance",
+    "ppg-pulse",
+    "healthcare"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "express": "^5.1.0"
+  }
+}
